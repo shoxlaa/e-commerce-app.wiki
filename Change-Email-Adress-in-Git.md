@@ -1,3 +1,6 @@
+# Email address config 
+Sometimes you have to change git hub email address if u have 2 accounts 
+
 1. Check your email global email 
  
 ```
