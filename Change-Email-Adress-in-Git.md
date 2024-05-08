@@ -26,8 +26,26 @@ git checkout
 ``` 
 3. Create new brunch
 ``` 
-git
+
+git checkout -b ＜new-branch＞
+
 ``` 
+4. Git add all files 
+
+``` 
+
+git add .
+
+``` 
+
+5. Git commit 
+
+``` 
+
+git commit -m “<my message >”
+
+``` 
+
 
 
 
