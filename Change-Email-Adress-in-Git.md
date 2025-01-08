@@ -49,6 +49,11 @@ git commit -m “<my message >”
 
 ``` 
 
+6.Git push 
+
+```
+git push
+```
 
 
 
